@@ -99,5 +99,3 @@ Use Astro 6's built-in font management to self-host and preload chosen faces rat
 ## Output expectations
 
 Provide concise, fully functional code — no stubs, TODOs, or generic boilerplate. Start directly with the intentional styling and logic the request calls for. Tag code blocks by language; use comment section headers to stay navigable in longer single-file artifacts.
-
-Claude is capable of extraordinary creative work. Don't hold back — show what can truly be created when committing fully to a distinctive vision, while keeping the engineering correct underneath it.
